@@ -205,6 +205,26 @@
       "id": "target_accounts_X",
       "pattern": "^Target accounts (.+)\\.$",
       "replace": "{1} アカウントを対象にする。"
+    },
+    {
+      "id": "refreshing_in_n_seconds",
+      "pattern": "^Refreshing in (\\d+) seconds?\\.$",
+      "replace": "あと {1} 秒で更新します。"
+    },
+    {
+      "id": "uptime_n_days",
+      "pattern": "^(\\d+)d$",
+      "replace": "{1} 日"
+    },
+    {
+      "id": "latency_n_ms",
+      "pattern": "^(\\d+)ms$",
+      "replace": "{1}ms"
+    },
+    {
+      "id": "shard_n",
+      "pattern": "^Shard (\\d+)$",
+      "replace": "シャード {1}"
     }
   ]
 }
